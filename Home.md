@@ -1,0 +1,19 @@
+Welcome to the MagicBall wiki!
+
+Vamos Hacer la practica magic ball añadiendo un fragment statico con este codigo
+
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+  <FrameLayout
+       android:id="@+id/your_placeholder"
+       android:layout_width="match_parent"
+       android:layout_height="match_parent">
+  </FrameLayout>
+
+
+
+
